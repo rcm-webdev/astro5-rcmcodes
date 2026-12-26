@@ -9,7 +9,7 @@ export const EXPERIENCE: ExperienceProp[] = [
     companyUrl: "https://chas.org/",
     description:
       "Handle ad hoc issues and errors, and build custom solutions that keep the data warehouse and cube current. Work with business analysts on feature requests.",
-    tldr: "Keep the warehouse and cube updated, and partner with business analysts on what they need next.",
+    tldr: "Keep the data warehouse and cube updated, and partner with business analysts on what they need next.",
     technologies: [],
   },
   {
