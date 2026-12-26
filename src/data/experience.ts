@@ -3,6 +3,16 @@ import { BRAND } from "./brand";
 
 export const EXPERIENCE: ExperienceProp[] = [
   {
+    dates: "October 2026 to Present",
+    title: "Data Engineer",
+    company: "CHAS Health",
+    companyUrl: "https://chas.org/",
+    description:
+      "Handle ad hoc issues and errors, and build custom solutions that keep the data warehouse and cube current. Work with business analysts on feature requests.",
+    tldr: "Keep the warehouse and cube updated, and partner with business analysts on what they need next.",
+    technologies: [],
+  },
+  {
     dates: "September 2022 to Present",
     title: "Full Stack Software Engineer, Technical Lead",
     company: "Twin Rocks Software Studio",
@@ -44,22 +54,5 @@ export const EXPERIENCE: ExperienceProp[] = [
       "Netlify",
     ],
     logo: "/logos/sec.webp",
-  },
-  {
-    dates: "August 2018 to August 2022",
-    title: "Medical Scribe",
-    company: "Idaho Urology Institute",
-    companyUrl: "https://www.idurology.com/",
-    description:
-      "Replaced inconsistent verbal-only onboarding with the clinic's first structured scribe training system, creating a repeatable process that remained after departure.",
-    tldr: "Built a durable onboarding/training system to standardize scribe workflows and make ramp-up repeatable.",
-    highlights: [
-      "Documented workflows, expectations, and operational standards that improved onboarding consistency and long-term knowledge transfer.",
-    ],
-    technologies: [
-      "Clinical Operations",
-      "Training Systems",
-      "Documentation",
-    ],
   },
 ];

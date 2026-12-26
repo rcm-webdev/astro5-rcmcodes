@@ -3,6 +3,16 @@ import { BRAND } from "./brand";
 
 export const PROJECTS: ProjectProp[] = [
   {
+    title: "UDS Load",
+    type: "Data",
+    projectUrl: "https://github.com/rcm-webdev",
+    description:
+      "In progress, on my own time. A Python pipeline that loads HRSA's free public Uniform Data System files into DuckDB with dlt. This card links to my GitHub profile until the repository is ready.",
+    tags: ["Python", "dlt", "DuckDB", "UDS"],
+    forCompany: "CHAS Health",
+    linkOnly: true,
+  },
+  {
     title: "Kit Tracker",
     type: "Full-Stack",
     projectUrl: "https://kittracker-production.up.railway.app/",

@@ -4,7 +4,7 @@ export const PROFILE = {
   title: "Data Engineer in Healthcare",
   focus: "Healthcare Data · Clinical Workflows · Python Pipelines",
   intro:
-    "Data engineer in healthcare, building on clinical operations experience to turn clinic workflows, training records, and supply data into pipelines and datasets teams can use with confidence.",
+    "Data engineer in healthcare. I support a community health center's warehouse and cube, and I practice pipeline work on public data.",
   imagePath: "/profile.png",
   imageAlt: "Pixel art avatar of Roberto M.",
 } as const;

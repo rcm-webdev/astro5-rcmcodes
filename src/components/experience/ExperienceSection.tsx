@@ -107,42 +107,72 @@ export function ExperienceSection({ experiences, projects }: SectionProps) {
                     <p className="text-xs font-semibold uppercase tracking-widest text-neutral-500">
                       Built
                     </p>
-                    <p className="text-xs text-neutral-600">click a card for demo</p>
+                    <p className="text-xs text-neutral-600">
+                      {expProjects.length > 0 && expProjects.every((p) => p.linkOnly)
+                        ? "opens GitHub"
+                        : "click a card for demo"}
+                    </p>
                   </div>
                   <div className="mt-3 grid gap-3">
                     {expProjects.length ? (
-                      expProjects.map((p) => (
-                        <button
-                          key={p.title}
-                          type="button"
-                          className="w-full rounded-xl border border-neutral-800/70 bg-neutral-950/30 p-4 text-left transition hover:border-neutral-700/80 hover:bg-neutral-900/40"
-                          onClick={() => setDemoProject(p)}
-                        >
-                          <div className="flex items-start justify-between gap-4">
-                            <div>
-                              <p className="text-sm font-semibold text-neutral-100">
-                                {p.title}
-                              </p>
-                              <p className="mt-1 text-xs leading-relaxed text-neutral-400">
-                                {p.description}
-                              </p>
-                            </div>
-                            <span className="shrink-0 rounded-full border border-neutral-800/70 bg-neutral-900/40 px-2.5 py-1 text-[11px] font-semibold text-neutral-200">
-                              Watch demo
-                            </span>
-                          </div>
-                          <div className="mt-3 flex flex-wrap gap-1.5">
-                            {p.tags.slice(0, 4).map((tag) => (
-                              <span
-                                key={tag}
-                                className="rounded-full border border-neutral-800/70 bg-neutral-900/30 px-2 py-0.5 text-[11px] font-medium text-neutral-300"
-                              >
-                                {tag}
+                      expProjects.map((p) => {
+                        const card = (
+                          <>
+                            <div className="flex items-start justify-between gap-4">
+                              <div>
+                                <p className="text-sm font-semibold text-neutral-100">
+                                  {p.title}
+                                </p>
+                                <p className="mt-1 text-xs leading-relaxed text-neutral-400">
+                                  {p.description}
+                                </p>
+                              </div>
+                              <span className="shrink-0 rounded-full border border-neutral-800/70 bg-neutral-900/40 px-2.5 py-1 text-[11px] font-semibold text-neutral-200">
+                                {p.linkOnly ? "GitHub" : "Watch demo"}
                               </span>
-                            ))}
-                          </div>
-                        </button>
-                      ))
+                            </div>
+                            <div className="mt-3 flex flex-wrap gap-1.5">
+                              {p.tags.slice(0, 4).map((tag) => (
+                                <span
+                                  key={tag}
+                                  className="rounded-full border border-neutral-800/70 bg-neutral-900/30 px-2 py-0.5 text-[11px] font-medium text-neutral-300"
+                                >
+                                  {tag}
+                                </span>
+                              ))}
+                            </div>
+                          </>
+                        );
+                        const cardClass =
+                          "w-full rounded-xl border border-neutral-800/70 bg-neutral-950/30 p-4 text-left transition hover:border-neutral-700/80 hover:bg-neutral-900/40";
+
+                        if (p.linkOnly) {
+                          return (
+                            <a
+                              key={p.title}
+                              href={p.projectUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className={cardClass}
+                              aria-label={`${p.title} on GitHub`}
+                              onClick={(e) => e.stopPropagation()}
+                            >
+                              {card}
+                            </a>
+                          );
+                        }
+
+                        return (
+                          <button
+                            key={p.title}
+                            type="button"
+                            className={cardClass}
+                            onClick={() => setDemoProject(p)}
+                          >
+                            {card}
+                          </button>
+                        );
+                      })
                     ) : (
                       <p className="mt-2 text-sm text-neutral-600">
                         No linked projects yet.
