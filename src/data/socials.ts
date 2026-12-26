@@ -1,6 +1,5 @@
 import IconGithub from "../components/icons/github.astro";
 import IconLinkedin from "../components/icons/linkedin.astro";
-import IconTwitter from "../components/icons/twitter.astro";
 import IconLinks from "../components/icons/links.astro";
 
 export const SOCIALS = [
@@ -13,11 +12,6 @@ export const SOCIALS = [
     name: "Linkedin",
     url: "https://www.linkedin.com/in/rcmcodes/",
     icon: IconLinkedin,
-  },
-  {
-    name: "Twitter",
-    url: "https://x.com/rcmwdev",
-    icon: IconTwitter,
   },
   {
     name: "Links",
