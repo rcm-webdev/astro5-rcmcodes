@@ -35,7 +35,7 @@ export const EXPERIENCE: ExperienceProp[] = [
     logo: BRAND.logoPath,
   },
   {
-    dates: "August 2022 to Present",
+    dates: "August 2022 to September 2026",
     title: "Clinical Operations, Internal Tooling Builder",
     company: "Spokane Eye Clinic",
     companyUrl: "https://www.spokaneeye.com/",
