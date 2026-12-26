@@ -1,10 +1,10 @@
 export const PROFILE = {
   displayName: "Roberto M.",
   alternateName: "Roberto Murillo",
-  title: "Full Stack Engineer",
-  focus: "Health Tech · Clinical Workflows · AI-Native Development",
+  title: "Data Engineer in Healthcare",
+  focus: "Healthcare Data · Clinical Workflows · Python Pipelines",
   intro:
-    "Full stack engineer at the intersection of health tech, clinical workflows, and AI-native development, building internal tools and platforms that help clinical teams work with less friction.",
+    "Data engineer in healthcare, building on clinical operations experience to turn clinic workflows, training records, and supply data into pipelines and datasets teams can use with confidence.",
   imagePath: "/profile.png",
   imageAlt: "Pixel art avatar of Roberto M.",
 } as const;

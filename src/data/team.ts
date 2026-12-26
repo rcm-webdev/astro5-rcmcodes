@@ -13,8 +13,8 @@ export type TeamMember = {
 export const TEAM: TeamMember[] = [
   {
     name: PROFILE.displayName,
-    role: `Founder · Full Stack Engineer · Technical Lead at ${BRAND.studioName}`,
-    bio: "Roberto brings full-stack engineering and operational context from shipping tools owners and staff use every day, not demos that never launch.",
+    role: `Founder · Data Engineer in Healthcare · Technical Lead at ${BRAND.studioName}`,
+    bio: "Roberto brings clinical operations context and production engineering from shipping tools owners and staff use every day, not demos that never launch.",
     imagePath: PROFILE.imagePath,
     imageAlt: PROFILE.imageAlt,
   },

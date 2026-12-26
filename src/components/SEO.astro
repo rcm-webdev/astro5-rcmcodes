@@ -34,14 +34,14 @@ const {
   twitter = {},
   structuredData,
   noindex = false,
-  keywords = `${PROFILE.displayName}, ${PROFILE.alternateName}, Full Stack Software Engineer, Spokane, React, TypeScript, Next.js, Astro, Node.js, Python, Prisma, Internal Tooling, rcmcodes`
+  keywords = `${PROFILE.displayName}, ${PROFILE.alternateName}, ${PROFILE.title}, Healthcare Data Engineer, Spokane, Python, SQL, Data Pipelines, Clinical Workflows, rcmcodes`
 } = Astro.props;
 
 // Default values for Open Graph
 const ogTitle = openGraph.title || title;
 const ogDescription = openGraph.description || description;
 const ogImage = openGraph.image || "https://rcmcodes.com/demo.png";
-const ogImageAlt = openGraph.imageAlt || `${PROFILE.displayName} - Full Stack Software Engineer`;
+const ogImageAlt = openGraph.imageAlt || `${PROFILE.displayName} - ${PROFILE.title}`;
 const ogType = openGraph.type || "website";
 
 // Default values for Twitter
@@ -49,7 +49,7 @@ const twitterCard = twitter.card || "summary_large_image";
 const twitterTitle = twitter.title || title;
 const twitterDescription = twitter.description || description;
 const twitterImage = twitter.image || "https://rcmcodes.com/demo.png";
-const twitterImageAlt = twitter.imageAlt || `${PROFILE.displayName} - Full Stack Software Engineer`;
+const twitterImageAlt = twitter.imageAlt || `${PROFILE.displayName} - ${PROFILE.title}`;
 
 // Default structured data for person/organization
 const defaultStructuredData = {
@@ -57,14 +57,14 @@ const defaultStructuredData = {
   "@type": "Person",
   "name": PROFILE.displayName,
   "alternateName": [PROFILE.alternateName, "rcmcodes"],
-  "description": "Full Stack Engineer | Health Tech · Clinical Workflows · AI-Native Development",
+  "description": `${PROFILE.title} | ${PROFILE.focus}`,
   "url": "https://rcmcodes.com",
   "image": "https://rcmcodes.com/profile.png",
   "sameAs": [
     "https://www.linkedin.com/in/rcmcodes/",
     "https://github.com/rcm-webdev"
   ],
-  "jobTitle": "Full Stack Engineer",
+  "jobTitle": PROFILE.title,
   "worksFor": {
     "@type": "Organization",
     "name": "Twin Rocks Software Studio"
@@ -75,11 +75,11 @@ const defaultStructuredData = {
     "React",
     "Node.js",
     "Python",
-    "Next.js",
-    "Astro",
-    "Prisma",
-    "Workflow Automation",
-    "Internal Tooling"
+    "SQL",
+    "Data Engineering",
+    "Healthcare Data",
+    "Clinical Workflows",
+    "Data Pipelines"
   ],
   "address": {
     "@type": "PostalAddress",
